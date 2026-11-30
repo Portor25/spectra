@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0a0d18">
   <link rel="icon" href="img/spectra-icon.png">
   <meta property="og:title" content="Spectra – ghost hunting kit for your phone">
-  <meta property="og:description" content="EMF meter, spirit box, EVP recorder, REM alarm, ghost cameras and a 3D room scanner, all running on your phone's real sensors. No ads, no subscription.">
+  <meta property="og:description" content="EMF meter, spirit box, EVP recorder, REM alarm, ghost cameras, VOX and a 3D room scanner, all running on your phone's real sensors. Free to try, no ads, no subscription.">
   <meta property="og:image" content="https://portordevs.com/spectra/img/share.png">
   <meta name="description" content="Spectra turns your Android phone into a ghost hunting kit: EMF meter, spirit box, EVP recorder, REM alarm, SLS and ghost cameras, all built on real sensor readings. No ads, no subscription.">
   <title>Spectra — Ghost hunting on real sensors</title>
@@ -51,6 +51,7 @@
     .brand-logo { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 18px rgba(155,123,255,.45); }
     .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 760; letter-spacing: -.04em; }
     .nav-links { display: flex; align-items: center; gap: 30px; color: var(--muted); font-size: 14px; font-weight: 650; }
+    .nav-links a { white-space: nowrap; }
     .nav-links a:hover { color: var(--ink); }
     .nav-links .nav-cta { color: #fff; background: linear-gradient(135deg, #8b5cf6, #ec4899); padding: 10px 17px; border-radius: 999px; white-space: nowrap; }
     .nav-links .nav-cta:hover { color: #fff; filter: brightness(1.08); }
@@ -93,9 +94,10 @@
     .phone img { width: 100%; height: auto; border-radius: 23px; }
     .phone-stage { position: relative; display: flex; justify-content: center; align-items: center; min-height: 520px; }
     .stage-glow { position: absolute; width: 76%; height: 72%; border-radius: 50%; background: rgba(112, 83, 241, .27); filter: blur(70px); }
-    .phone-stage .phone { position: relative; width: min(46%, 270px); }
-    .phone-stage .phone.back { transform: translate(18%, 34px) rotate(-5deg); opacity: .92; }
-    .phone-stage .phone.front { transform: translate(-12%, -10px) rotate(3deg); z-index: 1; }
+    .phone-stage .phone { position: relative; flex: 0 0 auto; width: min(37%, 236px); }
+    .phone-stage .phone.left { transform: translate(30%, 38px) rotate(-7deg); opacity: .9; }
+    .phone-stage .phone.front { transform: translateY(-12px); z-index: 1; }
+    .phone-stage .phone.right { transform: translate(-30%, 38px) rotate(7deg); opacity: .9; }
     .float-chip { position: absolute; right: 0; bottom: 30px; z-index: 2; display: flex; align-items: center; gap: 10px; padding: 11px 15px; border: 1px solid rgba(255,255,255,.12); border-radius: 13px; color: #e7eaff; background: rgba(20,25,42,.9); box-shadow: 0 14px 32px rgba(0,0,0,.3); font-size: 11px; font-weight: 700; }
     .float-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 13px var(--mint); }
 
@@ -182,6 +184,7 @@
     .credit { margin-top: 16px; margin-bottom: 0; color: var(--dim); font-size: 11px; }
 
     @media (max-width: 900px) {
+      .nav-links { gap: 18px; }
       .hero { padding-top: 68px; }
       .hero-grid { grid-template-columns: 1fr; gap: 42px; }
       .hero-copy { max-width: 680px; }
@@ -242,6 +245,7 @@
         <a href="#screenshots">Screenshots</a>
         <a href="#phantom">Phantom Vision</a>
         <a href="#plans">Free or Full</a>
+        <a href="#pod">Pod</a>
         <a href="#faq">Help</a>
         <a class="nav-cta" href="#download">Get Spectra</a>
       </nav>
@@ -254,20 +258,21 @@
         <div>
           <div class="hero-app"><img src="img/spectra-icon.png" alt="Spectra app icon" width="64" height="64"><div class="eyebrow">Android phones</div></div>
           <h1>Meet<br><span>Spectra.</span></h1>
-          <p class="hero-copy">A ghost hunting kit built on your phone's real sensors. EMF meter, spirit box, EVP recorder, REM alarm, ghost cameras and a 3D room scanner, with every reading logged to your case. No fake readings, no ads, no subscription.</p>
+          <p class="hero-copy">A ghost hunting kit built on your phone's real sensors. EMF meter, spirit box, EVP recorder, REM alarm, ghost cameras, VOX, a talking board and a 3D room scanner, with every reading logged to your case. No fake readings, no ads, no subscription.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.portordevs.spectra">
               <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.2 2.9c-.5.3-.8.8-.8 1.5v15.2c0 .7.3 1.2.8 1.5l8.2-9.1L4.2 2.9Zm9.2 10.1-7.5 8.4 11-6.4-3.5-2Zm5-3.9L6 2.1l7.4 8.3 5-1.3Zm-1.5 2.9 3-1.7c.7-.4.7-1.2 0-1.6l-2.8-1.6-4.7 2.5 4.5 2.4Z"/></svg>
               Get it on Google Play
             </a>
-            <a class="button button-quiet" href="#features">See all 15 tools <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#features">See all 16 tools <span aria-hidden="true">↓</span></a>
           </div>
-          <div class="hero-meta"><span>Free to start</span><i></i><span>One-off unlock, no subscription</span><i></i><span>No ads</span></div>
+          <div class="hero-meta"><span>Free to start</span><i></i><span>Try Full tools free, 5 min a day</span><i></i><span>One-off unlock, no subscription</span><i></i><span>No ads</span></div>
         </div>
-        <div class="phone-stage" aria-label="Spectra on two phones">
+        <div class="phone-stage" aria-label="Spectra on three phones">
           <div class="stage-glow"></div>
-          <figure class="phone back"><img src="img/home.webp" alt="Spectra's home screen with the live field monitor and all its tools" width="720" height="1603"></figure>
+          <figure class="phone left"><img src="img/talking-board.webp" alt="Spectra's talking board" width="720" height="1603"></figure>
           <figure class="phone front"><img src="img/phantom-cloud.webp" alt="Phantom Vision scanning a room as a 3D point cloud" width="560" height="1247"></figure>
+          <figure class="phone right"><img src="img/home.webp" alt="Spectra's home screen with the live field monitor and all its tools" width="720" height="1603"></figure>
           <div class="float-chip"><span class="float-dot"></span> Every reading from real hardware</div>
         </div>
       </div>
@@ -279,17 +284,17 @@
 
     <section class="section features" id="features">
       <div class="wrap">
-        <div class="section-head"><div class="eyebrow">15 tools in one app</div><h2>A full investigation kit.<br>In your pocket.</h2><p>Seven tools are free. The rest come with Spectra Full, and you can try each one free for 5 minutes a day.</p></div>
+        <div class="section-head"><div class="eyebrow">16 tools in one app</div><h2>A full investigation kit.<br>In your pocket.</h2><p>Seven tools are free. The rest come with Spectra Full, and you can try each one free for 5 minutes a day.</p></div>
         <div class="feature-grid">
           <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0"/><path d="m12 16 4-5"/><circle cx="12" cy="16" r="1.5"/></svg></span><span class="free">Free</span></div><h3>EMF meter</h3><ul><li>K2-style lights, gauge and a live graph</li><li>Zero it to the room, then watch for changes</li><li>Readings taken while the phone moved are flagged</li></ul></article>
           <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="m7 8 10-5M7 14h4m4 0h2"/></svg></span><span class="free">Free</span></div><h3>Spirit box</h3><ul><li>A reel of 3,500+ words that stops only when a sensor or sound is disturbed</li><li>Tells you what stopped it</li><li>Full: sweeps real AM and FM radio stations and transcribes what was said</li></ul></article>
           <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M3 12h2m2-4v8m4-11v14m4-10v6m4-3h2"/></svg></span><span class="free">Free</span></div><h3>EVP recorder</h3><ul><li>Raw microphone capture with a live spectrogram</li><li>Voice detection, slow-down and reverse</li><li>Every sensor recorded on the same timeline as the audio</li></ul></article>
           <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span class="free">Free</span></div><h3>Haunted Places</h3><ul><li>695 documented haunted places, worldwide</li><li>On a map, with distance, directions and the source</li><li>Tag your own spots and start a case there</li></ul></article>
           <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></span><span class="premium">Full</span></div><h3>Phantom Vision</h3><ul><li>The camera's AI looks for figures while depth checks if anything is really there</li><li>3D Matrix scanner that sees up to 20 m</li><li>Works with or without a depth sensor</li></ul></article>
-          <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><span class="premium">Full</span></div><h3>Ghost Cam &amp; SLS camera</h3><ul><li>Night vision, a Twilight low-light mode and evidence video</li><li>Motion trap and stick-figure detection</li><li>Cats, dogs, birds, dolls and soft toys are labelled so you can rule them out</li></ul></article>
+          <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><span class="premium">Full</span></div><h3>Ghost Cam &amp; SLS camera</h3><ul><li>Night vision, a Twilight low-light mode and evidence video</li><li>Motion trap and stick-figure detection</li><li>Optional animal &amp; toy recognition: cats, dogs, birds, dolls and soft toys are labelled so you can rule them out</li></ul></article>
           <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7m7 0a5 5 0 0 0 0-7M5.6 5.6a9 9 0 0 0 0 12.8m12.8 0a9 9 0 0 0 0-12.8"/></svg></span><span class="premium">Full</span></div><h3>REM alarm &amp; Music Box</h3><ul><li>Watches six sensors: field, proximity, light, vibration, temperature and sound</li><li>Music Box plays only when it is disturbed</li><li>Every trigger is logged with its cause</li></ul></article>
-          <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H8l-4 4z"/><path d="M8 9h8m-8 3h5"/></svg></span><span class="premium">Full</span></div><h3>EVP-ITC, Static Voice &amp; Talking Board</h3><ul><li>Words appear only when a sensor is disturbed, never on a timer</li><li>Each word shows the reading that caused it</li><li>A talking board moved only by real sensor readings</li></ul></article>
-          <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 4h6l2 2h8v14H4z"/><path d="M8 12h8m-8 4h5"/></svg></span><span class="premium">Full</span></div><h3>Cases &amp; Spectra Analyst</h3><ul><li>Every reading, recording, photo and note on one timeline (free)</li><li>Analyst finds activity seen on several instruments at once</li><li>Lists the everyday explanations, and exports reports</li></ul></article>
+          <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H8l-4 4z"/><path d="M8 9h8m-8 3h5"/></svg></span><span class="premium">Full</span></div><h3>EVP-ITC, Static Voice, VOX &amp; Talking Board</h3><ul><li>Words appear only when a sensor is disturbed, never on a timer</li><li>VOX: speech fragments over white, pink or brown noise, shaped by the room's sensors, with recording</li><li>A talking board moved only by real sensor readings. Slide the planchette to GOODBYE yourself to close</li></ul></article>
+          <article class="feature-card"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 4h6l2 2h8v14H4z"/><path d="M8 12h8m-8 4h5"/></svg></span><span class="premium">Full</span></div><h3>Cases &amp; Spectra Analyst</h3><ul><li>Every reading, recording, photo and note on one timeline (free)</li><li>Analyst finds activity seen on several instruments at once</li><li>Lists the everyday explanations, and exports reports</li><li>Back up to Google Drive, OneDrive or Dropbox</li></ul></article>
         </div>
       </div>
     </section>
@@ -302,7 +307,7 @@
           <figure><div class="phone"><img src="img/static-voice.webp" alt="Static Voice showing the word FEEL caused by light" loading="lazy" width="720" height="1603"></div><figcaption>Static Voice<span>A word only when a sensor moves</span></figcaption></figure>
           <figure><div class="phone"><img src="img/rem-alarm.webp" alt="REM alarm watching six sensors" loading="lazy" width="720" height="1603"></div><figcaption>REM alarm<span>Six sensors watching at once</span></figcaption></figure>
           <figure><div class="phone"><img src="img/evp-itc.webp" alt="EVP-ITC word stopped by a magnetic field change" loading="lazy" width="720" height="1603"></div><figcaption>EVP-ITC<span>Words stopped by real events</span></figcaption></figure>
-          <figure><div class="phone"><img src="img/talking-board.webp" alt="Talking board" loading="lazy" width="720" height="1603"></div><figcaption>Talking Board<span>Moved only by sensor readings</span></figcaption></figure>
+          <figure><div class="phone"><img src="img/talking-board.webp" alt="Talking board" loading="lazy" width="720" height="1603"></div><figcaption>Talking Board<span>Moved by sensors, closed by you</span></figcaption></figure>
           <figure><div class="phone"><img src="img/ghost-cam.webp" alt="Ghost Cam full screen" loading="lazy" width="720" height="1603"></div><figcaption>Ghost Cam<span>Photo, video and motion trap</span></figcaption></figure>
           <figure><div class="phone"><img src="img/emf-meter.webp" alt="EMF meter gauge" loading="lazy" width="720" height="1603"></div><figcaption>EMF meter<span>Gauge, K2 lights and graph</span></figcaption></figure>
           <figure><div class="phone"><img src="img/evp-recorder.webp" alt="EVP recorder with a live spectrogram" loading="lazy" width="720" height="1603"></div><figcaption>EVP recorder<span>Raw audio with a spectrogram</span></figcaption></figure>
@@ -358,7 +363,7 @@
     <section class="section plans" id="plans">
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">Choose what suits you</div><h2>Free or Spectra Full.</h2></div>
-        <p class="plan-note">Spectra is free to install. Spectra Full is a one-off purchase in Google Play: no subscription, and it's yours for good. Every Full tool can be tried free for 5 minutes a day.</p>
+        <p class="plan-note"><strong>Try before you buy:</strong> Spectra is free to install, and every Full tool marked “5 min a day” can be used free for 5 minutes every day. Spectra Full is a one-off purchase in Google Play: no subscription, and it's yours for good. </p>
         <div class="table-wrap"><table>
           <thead><tr><th>Tool</th><th>Free</th><th>Full</th></tr></thead>
           <tbody>
@@ -370,10 +375,29 @@
             <tr><td>Phantom Vision and 3D Matrix scanner</td><td class="no">5 min<small>a day</small></td><td class="yes">✓</td></tr>
             <tr><td>Ghost Cam and SLS camera</td><td class="no">5 min<small>a day</small></td><td class="yes">✓</td></tr>
             <tr><td>REM alarm and Music Box</td><td class="no">5 min<small>a day</small></td><td class="yes">✓</td></tr>
-            <tr><td>EVP-ITC, Static Voice and Talking Board</td><td class="no">5 min<small>a day</small></td><td class="yes">✓</td></tr>
+            <tr><td>EVP-ITC, Static Voice, VOX and Talking Board</td><td class="no">5 min<small>a day</small></td><td class="yes">✓</td></tr>
             <tr><td>Professional dashboard, Spectra Analyst and report export</td><td class="no">–</td><td class="yes">✓</td></tr>
+            <tr><td>AI assistant and backup to Google Drive, OneDrive or Dropbox</td><td class="no">–</td><td class="yes">✓</td></tr>
           </tbody>
         </table></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="pod">
+      <div class="wrap showcase">
+        <div class="showcase-copy">
+          <div class="eyebrow">Coming next <span class="premium" style="margin-left:6px">In development</span></div>
+          <h2>Spectra Pod.</h2>
+          <p>A small clip-on accessory we are designing to give Spectra senses a phone doesn't have. <strong>In development: the final design may differ.</strong> It is not on sale yet.</p>
+          <ul class="tick-list">
+            <li>Thermal camera: sees heat across a wide 110° view</li>
+            <li>Depth sensor: measures distance in total darkness</li>
+            <li>Temperature and humidity sensor for accurate cold spots</li>
+            <li>Clips onto your phone and connects to Spectra</li>
+          </ul>
+          <p class="small-note" style="margin-top:18px">Concept design shown; the final design may differ. Follow <a href="https://www.tiktok.com/@portordev" style="color:var(--mint)">@portordev on TikTok</a> for updates.</p>
+        </div>
+        <div><img src="img/spectra-pod-concept.webp" alt="Concept design of the Spectra Pod clipped onto a phone, with a thermal camera, depth sensor and temperature sensor" loading="lazy" width="1080" height="1350" style="width:100%;max-width:440px;height:auto;margin:auto;border-radius:20px;border:1px solid rgba(220,226,255,.16);box-shadow:0 30px 60px rgba(0,0,0,.45)"></div>
       </div>
     </section>
 
@@ -397,6 +421,7 @@
           <details><summary>Are the readings real?</summary><p>Yes. Every reading comes from your phone's own hardware. Spirit box words, Static Voice and the Talking Board only respond to real sensor events, never to a timer or a script, and each word shows the reading that caused it.</p></details>
           <details><summary>Is it free?</summary><p>Yes, seven tools are free for good, including the EMF meter, spirit box word reel, EVP recorder and Haunted Places. Spectra Full is a one-off purchase that unlocks the rest, and you can try each Full tool free for 5 minutes a day first.</p></details>
           <details><summary>Which phones does it work on?</summary><p>Android phones and tablets running Android 10 or newer. Most phones have a magnetometer and motion sensors; light, pressure and depth sensors vary. If your phone lacks a sensor, Spectra tells you rather than faking a reading.</p></details>
+          <details><summary>What is the Spectra Pod?</summary><p>A clip-on accessory we are designing, with a thermal camera, a depth sensor and an accurate temperature and humidity sensor. It is in development, the final design may differ, and it is not on sale yet. Follow us on <a href="https://www.tiktok.com/@portordev">TikTok</a> for news.</p></details>
           <details><summary>Does it need the internet?</summary><p>Most tools work offline. The live radio spirit box and the Haunted Places map need a connection.</p></details>
           <details><summary>Where do my recordings go?</summary><p>They stay on your phone, in your case files. Nothing is sent to us. You can export or back up a case when you choose. See the <a href="privacy-policy.html">privacy policy</a>.</p></details>
           <details><summary>Where can I get help or suggest a feature?</summary><p>Open the User guide in the app’s Settings, use Help and feedback there, or email <a href="mailto:PortorDevs@gmail.com">PortorDevs@gmail.com</a>.</p></details>
